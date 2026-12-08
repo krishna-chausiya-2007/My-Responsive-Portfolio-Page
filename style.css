@@ -1,0 +1,58 @@
+body{
+    font:18px/1.6 system-ui,sans-serif;
+    margin:0;
+    color:#17212b;
+    background-color: black;
+}
+main,header,footer{
+    max-width:56rem;
+    margin:auto;
+    padding:1rem
+}
+header h1
+{
+    color: red;
+}
+main section h2
+{
+    color: greenyellow;
+}
+main section p
+{
+    color: orange;
+}
+input,button{
+    font:inherit;
+    padding:.6rem;
+    max-width:100%;
+    box-sizing:border-box
+}
+button{
+    cursor:pointer
+}
+img{
+    max-width:100%;
+    height:auto
+}
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));
+    gap:1rem
+}
+.card{
+    padding:1rem;
+    background:orange;
+    border-radius: 12px;
+}
+.card h3
+{
+    color: blue;
+}
+.card p
+{
+    color: white;
+}
+:focus-visible{
+    outline:3px solid #154c79;
+    outline-offset:3px
+}
